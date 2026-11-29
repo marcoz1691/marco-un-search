@@ -1,0 +1,8 @@
+{
+  "name": "sellbird-sales",
+  "version": "1.0.0",
+  "description": "Skills de prospección y ventas B2B basadas en Sellbird: cold email, prospección/calificación y manejo de respuestas y objeciones.",
+  "author": { "name": "Marco Zurita" },
+  "license": "AGPL-3.0",
+  "keywords": ["sales", "cold-email", "prospecting", "lead-generation", "sellbird"]
+}
