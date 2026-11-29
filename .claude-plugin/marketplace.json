@@ -1,0 +1,12 @@
+{
+  "name": "marco-un-search",
+  "owner": { "name": "Marco Zurita" },
+  "plugins": [
+    {
+      "name": "sellbird-sales",
+      "source": "./plugins/sellbird-sales",
+      "description": "Skills de prospección y ventas B2B basadas en Sellbird: cold email, prospección/calificación y manejo de respuestas y objeciones.",
+      "version": "1.0.0"
+    }
+  ]
+}
