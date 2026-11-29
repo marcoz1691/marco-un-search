@@ -1,6 +1,11 @@
 {
   "name": "marco-un-search",
-  "owner": { "name": "Marco Zurita" },
+  "owner": {
+    "name": "Marco Zurita"
+  },
+  "metadata": {
+    "description": "Plugins de Marco Zurita para Claude Code: ventas B2B y prospección."
+  },
   "plugins": [
     {
       "name": "sellbird-sales",
